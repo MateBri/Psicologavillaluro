@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lic. Maria Florencia Augusto - Villa Luro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="icon" href="img/psi.jpg">
+
+<script src="index.js"></script>
+
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        html { scroll-behavior: smooth; }
+        
+       
+        nav a {
+            transition: color 0.3s ease, border-color 0.3s ease, font-weight 0.3s ease;
+        }
+        
+        
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 2.3s cubic-bezier(0.5, 0, 0.2, 1) forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-container-padding py-md max-w-screen-xl mx-auto">
+<div class="text-headline-md font-headline-md text-4xl md:text-4xl tracking-tight text-primary dark:text-primary-fixed-dim">
+                Lic. Maria Florencia Augusto <img class="inline-block w-10 h-auto ml-1 align-middle" src="img/bandera arge.jpg" alt="Bandera de Argentina">
+            </div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-label-sm font-label-sm text-primary dark:text-primary-fixed-dim border-b-2 border-primary pb-1 font-semibold nav-link" href="#inicio">Inicio</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors nav-link" href="#sobre-mi">Sobre Mí</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors nav-link" href="#especialidades">Especialidades</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors nav-link" href="#dirección">Dirección</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors nav-link" href="#online">Modalidad Online</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors nav-link" href="#contacto">Contacto</a>
+</nav>
+
+<button class="md:hidden text-on-surface flex items-center">
+
+</button>
+</div>
+</header>
+<main class="flex-grow pt-[88px]">
+<!-- Hero Section -->
+<section class="px-container-padding py-xl md:py-24 max-w-screen-xl mx-auto flex flex-col-reverse md:flex-row items-center gap-xl" id="inicio">
+<div class="flex-1 flex flex-col gap-lg items-start">
+<h1 class="text-headline-lg-mobile font-headline-lg-mobile md:text-headline-lg md:font-headline-lg text-on-surface">
+                    Un espacio para escucharte y encontrar tu equilibrio.
+                </h1>
+<p class="text-body-md font-body-md text-on-surface-variant">En el corazón de Villa Luro, mi consultorio psicologico esta diseñado para atender niños, jóvenes y adultos que buscan transitar sus desafíos y sueños con herramientas prácticas y efectivas. Juntos transitaremos un proceso personalizado, basado en la escucha y el respeto, para que puedas comprender lo que te pasa y alcanzar tu bienestar</p>
+<div class="flex flex-col sm:flex-row gap-sm w-full sm:w-auto">
+<a class="inline-flex justify-center items-center bg-primary text-on-primary px-xl py-sm rounded-full text-body-md font-body-md hover:opacity-90 transition-opacity min-h-[48px]" href="https://wa.me/5491133836969?text=Hola%20Florencia,%20me%20gustaría%20agendar%20una%20cita.">
+                        Solicitar  Turno
+                    </a>
+</div>
+</div>
+<div class="flex-1 w-full flex justify-center">
+<div class="relative w-full max-w-md aspect-[5/7] rounded-xl overflow-hidden bg-surface-variant">
+<img alt="Retrato profesional de la Lic. Maria Florencia Augusto." class="object-cover w-full h-full" data-alt="Profesional de la salud mental" src="img\flor.jpg"/>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-surface-container-low py-xl px-container-padding" id="sobre-mi">
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row gap-xl items-center">
+<div class="flex-1">
+<div class="aspect-square max-w-sm mx-auto rounded-full overflow-hidden bg-surface-variant border-4 border-surface">
+<img alt="Detalle del consultorio" class="object-cover w-full h-full" data-alt="A serene detail shot of a modern, minimalist psychology consulting room. Focus on a comfortable, light-beige armchair next to a small wooden side table holding a ceramic mug and a subtle green plant. The lighting is soft and diffused, creating a peaceful, non-judgmental atmosphere. The color scheme strictly adheres to sand, warm grey, and dry mint green tones, embodying therapeutic minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvVlf-6P0GdiL10Df8-flfaSXbJ_txHnEUkkz1kXCZoTtifEgxLB8dUI0N-X8qHTjfT0O4Dr_so5uJeV4jXX-E-8bMDO7erUvmDaq4evVMSirXBwUtXhTkhlp9-fIlQ1LZLL-gQLeCuQseZGEHBPTzRSzFJqs6ZZYprARFtbmDSNWsV9NbAs_phFDIlW2exKzgPDyHARoLB1Rt1JH2z8pDDgUNrN-WiRXmqBtI8taqEJcmbV2L9EIk4ZPMc6JiMRLD17jhRZGS3v4"/>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-md">
+<span class="text-headline-md font-headline-md text-primary uppercase tracking-widest" class="arriba">Sobre Mí</span>
+
+<p class="text-body-md font-body-md text-on-surface-variant"> Soy Psicóloga egresada de la Universidad de Buenos Aires, docente universitaria y madre de mujeres. Me considero una persona profundamente curiosa acerca de la experiencia humana y de las múltiples formas de sentir, pensar y habitar el mundo.</p>
+
+<p class="text-body-md font-body-md text-on-surface-variant"> A lo largo de mi recorrido profesional me desempeñé tanto en el ámbito público como privado, acompañando a niños con problemáticas severas, familias, adolescentes y adultos en distintos espacios de salud mental. También trabajé en gabinetes pedagógicos escolares, fui docente de Psicología y Filosofía en escuelas secundarias y actualmente me desempeño como perito de oficio en distintos fueros de la justicia Nacional, Federal y Provincial. Continuamente realizo cursos de formación de actualización profesional. </p>
+
+<p class="text-body-md font-body-md text-on-surface-variant"> Disfruto de la naturaleza, de observar las pequeñas cosas y de encontrar belleza en lo cotidiano. La música, la lectura, los proyectos creativos y esos instantes donde el tiempo parece detenerse forman parte de mi manera de mirar la vida, de entender al ser humano y mi razón de ser en este plano. </p>
+
+<p class="text-body-md font-body-md text-on-surface-variant"> Creo profundamente en el autoconocimiento como una posibilidad de transformación. Aunque no siempre sea un proceso fácil, puede convertirse en una de las decisiones más valiosas para vivir con mayor conciencia, libertad y autenticidad.</p>
+              
+</div>
+</div>
+</section>
+<!-- Specialties Section -->
+<section class="px-container-padding py-xl max-w-screen-xl mx-auto" id="especialidades">
+<div class="text-center mb-xl flex flex-col gap-sm items-center">
+<span class="text-headline-md font-headline-md text-primary uppercase tracking-widest">Especialidades</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">psychology</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Ansiedad y Manejo del Estrés</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Te brindo herramientas prácticas para regular la ansiedad, el estrés laboral o académico y las preocupaciones constantes, promoviendo un estado de calma y equilibrio emocional.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">mindfulness</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Depresión y Procesos del Ánimo</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Acompañamiento profesional para abordar la apatía, la falta de motivación y los síntomas depresivos. El objetivo es recuperar la vitalidad y desarrollar estrategias de afrontamiento saludables.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">diversity_2</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Duelo y Transiciones de Vida</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Brindo apoyo en las pérdidas, separaciones o cambios vitales significativos que ocurren a lo largo de la vida humana. Un proceso cuidado para procesar el dolor y adaptarse a las nuevas etapas personales guiadas por tus propios valores y objetivos.
+                    </p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">diversity_1</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Autoestima y Desarrollo Personal</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Trabajamos en el fortalecimiento del autoconocimiento y la confianza en uno mismo. Construimos juntos tu autoaceptación, el establecimiento de límites y el despliegue de tu potencial individual.
+                    </p>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">diversity_3</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Niñez y Neurodiversidad</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Abordaje especializado en infancia y adolescentes, incluyendo el acompañamiento a padres,  fomentando un entorno de aprendizaje y crecimiento adaptado a cada necesidad.
+                    </p>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container rounded-xl p-md flex flex-col gap-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300, 'FILL' 0;">diversity_4</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-surface">Enfoques y Abordajes Clínicos</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                        Pongo al servicio de cada tratamiento herramientas provenientes de la Terapia Cognitivo-Conductual, de las llamadas “terapias de tercera generación” y de mi sólida formación en psicoanálisis, integrando estos enfoques de manera personalizada según las necesidades y objetivos de cada paciente.
+                    </p>
+</div>
+</section>
+
+<!-- Direction Section --> 
+<section class="px-container-padding py-xl max-w-screen-xl mx-auto fade-in-up" id="dirección">
+<div class="text-center mb-xl flex flex-col gap-sm items-center">
+<span class="text-headline-md font-headline-md text-primary uppercase tracking-widest">Dirección</span>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-lg">
+Mi consultorio está ubicado en Anselmo Sáenz Valiente 69, Cdad. Autónoma de Buenos Aires.
+</p>
+<div class="text-center mb-sm flex flex-col gap-sm items-center" > <img src="img/Emblema_Villa_Luro.jpg" alt="emblema de Villa Luro" class="w-32 h-auto">  </div>
+
+</div>
+
+<div class="w-full max-w-4xl mx-auto rounded-xl overflow-hidden shadow-lg mt-sm">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.644830369324!2d-58.512568323258805!3d-34.63841465933312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc84b4223bffb%3A0x404e1816e5ceed70!2sAnselmo%20S%C3%A1enz%20Valiente%2069%2C%20C1408%20Villa%20Luro%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1778387247235!5m2!1ses-419!2sar" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<div class="flex justify-center mt-lg">
+<a href="https://www.google.com/maps/dir/?api=1&destination=Anselmo+S%C3%A1enz+Valiente+69,+C1408+Villa+Luro,+Buenos+Aires" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center bg-primary text-on-primary px-xl py-sm rounded-full text-body-md font-body-md hover:opacity-90 transition-opacity min-h-[48px]">
+Cómo llegar
+</a>
+</div>
+</section>
+
+<!-- Online Section -->
+<section class="bg-surface-container-low py-xl px-container-padding fade-in-up" id="online">
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row-reverse gap-xl items-center">
+<div class="flex-1">
+<div class="rounded-3xl overflow-hidden bg-surface-variant border-4 border-surface">
+<img alt="Detalle del consultorio" class="object-cover w-full h-full" data-alt="A serene detail shot of a modern, minimalist psychology consulting room. Focus on a comfortable, light-beige armchair next to a small wooden side table holding a ceramic mug and a subtle green plant. The lighting is soft and diffused, creating a peaceful, non-judgmental atmosphere. The color scheme strictly adheres to sand, warm grey, and dry mint green tones, embodying therapeutic minimalism." src="img/sinfronteras.png"/>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-md">
+<span class="text-headline-md font-headline-md text-primary uppercase tracking-widest" class="arriba">Modalidad Online</span>
+
+<p class="text-body-md font-body-md text-on-surface-variant">A través de sesiones virtuales de 45 minutos por plataformas como Google Meet o Zoom, te ofrezco un espacio terapéutico con absoluta flexibilidad horaria y geográfica. Ideal para quienes buscan optimizar sus tiempos o residen fuera del país y eligen llevar adelante su proceso terapéutico en su propio idioma y con un profesional de confianza.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="px-container-padding py-xl md:py-24 max-w-screen-xl mx-auto flex flex-col gap-xl items-center fade-in-up" id="contacto">
+<div class="text-center flex flex-col gap-sm items-center">
+<span class="text-headline-md font-headline-md text-primary uppercase tracking-widest">Contacto</span>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-lg">
+Seguime en mis redes sociales y escribime para agendar tu turno o resolver cualquier duda.
+</p>
+</div>
+
+<div class="flex gap-lg justify-center flex-wrap">
+    
+<!-- Instagram -->
+<a href="https://www.instagram.com/psicologavillaluro/" target="_blank" rel="noopener noreferrer" class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary flex items-center justify-center transition-all duration-300 hover:shadow-lg">
+<img src="img/pngwing.com.png" alt="Instagram" width="38" height="38" style="display:block;">
+</a>
+
+<!-- Blog -->
+<a href="https://psicologavillaluro.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer" class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary flex items-center justify-center transition-all duration-300 hover:shadow-lg">
+<img src="img/blog.svg" alt="Blog" width="36" height="36" style="display:block;">
+</a>
+</div>
+</section>
+ 
+</main>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/5491133836969?text=Hola%20Florencia,%20me%20gustaría%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-primary-container hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition-all hover:scale-110" title="Contactar por WhatsApp">
+<img src="img/Whatsapp.svg" alt="WhatsApp" width="36" height="36" style="display:block;">
+</a>
+
+<!-- Footer -->
+<footer class="w-full py-xl bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-lg px-container-padding max-w-screen-xl mx-auto">
+<div class="text-headline-md font-headline-md text-primary dark:text-primary-fixed-dim">
+                Lic. en Psicología
+                <div class="text-body-md font-body-md text-on-surface-variant text-left md:text-left text-sm">
+               
+                variosmariaflorenciaaugusto@gmail.com
+            </div>
+            </div>
+            
+<div class="text-body-md font-body-md text-on-surface-variant text-center md:text-left text-sm">
+                © 2026 Villa Luro • Consultorio de Psicología Clínica. Todos los derechos reservados.
+                <span class="block text-gray-400 mt-2">Construido por <a href="https://wa.me/5491150456474" target="_blank" rel="noopener noreferrer" class="hover:underline text-gray-500">Mateo</a> • Dev & Design</span>
+                <span class="block text-gray-400 mt-2">mateobrichetti@gmail.com</span>
+            </div>
+</div>
+</footer>
+</body> </html>
